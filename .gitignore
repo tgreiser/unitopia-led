@@ -1,0 +1,63 @@
+# TouchDesigner 2025 Project
+
+# Backup files
+Backup/
+*.bak
+*.backup
+*.toe.bak
+
+# Log files
+LOG/
+*.log
+*.txt.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# TouchDesigner cache and temporary files
+*.cache
+*.tdcache
+
+# Compiled Python files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Environment variables
+.env
+.env.local
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
